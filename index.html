@@ -161,18 +161,44 @@
               </div>
             </article>
 
+            <article class="pane card hero-card" data-tags="web mobile backend ai">
+              <div class="body">
+                <div class="badges">
+                  <span class="badge">PWA</span>
+                  <span class="badge">EN / ES</span>
+                </div>
+                <div class="card-head">
+                  <h3>Kasa</h3>
+                  <span class="year">2026</span>
+                </div>
+                <p>A cheerful, private app for a shared home: repeating chores that remember who did them, little jobs on a floor plan that turns green as you clear it, a shopping list that learns what your house buys, and a meal planner.</p>
+                <p>It runs for free on Cloudflare, signs in with Face ID or a fingerprint through passkeys, sends encrypted push reminders, and has an MCP server so you can ask Claude what's left to buy.</p>
+                <ul class="stack">
+                  <li>React</li><li>TypeScript</li><li>Hono</li><li>Cloudflare Workers</li><li>D1 (SQLite)</li><li>Passkeys</li><li>Web Push</li><li>MCP</li><li>Playwright</li>
+                </ul>
+              </div>
+              <div class="media">
+                <div class="phones">
+                  <div class="phone"><img src="./assets/img/projects/kasa-today.webp" width="600" height="1298" alt="Kasa Today screen in the glass look: greeting, today's chores with a progress ring, today's food and the shopping count" loading="lazy"></div>
+                  <div class="phone"><img src="./assets/img/projects/kasa-little-jobs.webp" width="600" height="1298" alt="Kasa Little jobs in the glass look, dark mode: an example floor plan with jobs per room and a weekly goal" loading="lazy"></div>
+                  <div class="phone"><img src="./assets/img/projects/kasa-meals.webp" width="600" height="1298" alt="Kasa meal planner in the glass look: lunch and dinner for today with who cooks, and the next days" loading="lazy"></div>
+                </div>
+              </div>
+            </article>
+
             <article class="pane card" data-tags="web backend">
               <div class="media">
                 <div class="window">
-                  <div class="window-bar"><span class="dots"><i></i><i></i><i></i></span><span class="url">localhost:8000 · cashandinv</span></div>
-                  <img src="./assets/img/projects/cashandinv-dashboard.webp" width="1100" height="765" alt="cashandinv dashboard with demo data: total net worth, net worth over time chart, breakdown by connected account (three brokers, a fund platform and a bank) and asset class" loading="lazy">
+                  <div class="window-bar"><span class="dots"><i></i><i></i><i></i></span><span class="url">127.0.0.1:8001 · cashandinv</span></div>
+                  <img src="./assets/img/projects/cashandinv-dashboard.webp" width="1600" height="1075" alt="cashandinv Overview in dark mode with demo data: total net worth and its chart, this month's spending, income and investing, alerts worth a look and upcoming bills" loading="lazy">
                 </div>
               </div>
               <div class="body">
                 <div class="badges"><span class="badge">local-first</span></div>
                 <div class="card-head"><h3>cashandinv</h3><span class="year">2026</span></div>
-                <p>One dashboard for all my money. It connects to several brokers, fund platforms and banks through read-only third-party APIs and statement imports, adds everything up in euros and tracks net worth over time. It runs locally, so keys and balances stay on my machine.</p>
-                <ul class="stack"><li>Python</li><li>FastAPI</li><li>Jinja2</li><li>SQLite</li><li>third-party APIs</li><li>statement imports</li><li>pytest</li></ul>
+                <p>One dashboard for all my money. It connects to several brokers, fund platforms and banks through read-only third-party APIs and statement imports, adds everything up in euros and tracks net worth over time.</p>
+                <p>The redesign adds every movement in one searchable list, recurring bills and subscriptions, savings goals, a target allocation and alerts worth a look. It all runs locally, so keys and balances stay on my machine.</p>
+                <ul class="stack"><li>Python</li><li>FastAPI</li><li>Jinja2</li><li>SQLite</li><li>vanilla JS</li><li>third-party APIs</li><li>pytest</li></ul>
                 <div class="links"><span class="note">screenshot uses demo data</span></div>
               </div>
             </article>
@@ -187,7 +213,7 @@
               <div class="body">
                 <div class="badges"><span class="badge live">live</span><span class="badge">i18n es/en</span></div>
                 <div class="card-head"><h3>EduAssAI</h3><span class="year">2026</span></div>
-                <p>A calm website for teachers and families working on everyday routines with children who need extra support, including autistic children. Pictograms, read-aloud and no timers.</p>
+                <p>A calm website for teachers and families working on everyday routines with children who need extra support, including autistic children. Two activities so far: putting "now and next" in order, and naming pictograms aloud. Read-aloud and no timers.</p>
                 <ul class="stack"><li>React 19</li><li>TypeScript</li><li>Vite</li><li>i18next</li><li>Hono</li><li>PostgreSQL</li><li>Drizzle</li><li>Cloudflare Workers</li></ul>
                 <div class="links">
                   <a href="https://manuelpcastro.github.io/eduassai/">open app</a>
