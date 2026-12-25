@@ -1154,3 +1154,91 @@ footer .wrap {
   }
 
 }
+
+/* ---------- Work: Developer Cockpit ---------- */
+
+.cockpit {
+  margin-top: 22px;
+  padding: 30px 32px 24px;
+}
+
+.cockpit h3 {
+  margin: 14px 0 10px;
+  font-size: clamp(26px, 3.2vw, 36px);
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+}
+
+.cockpit-text > p {
+  margin: 0 0 16px;
+  max-width: 68ch;
+  color: var(--text-muted);
+}
+
+.cockpit .feature-list {
+  max-width: 78ch;
+}
+
+.cockpit .feature-list strong {
+  color: var(--text);
+  font-weight: 500;
+}
+
+.cockpit-sketch {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 26px;
+  border: 1px solid var(--hairline-strong);
+  border-radius: 12px;
+  background: var(--pane-strong);
+}
+
+.cockpit-sketch text {
+  font-family: var(--mono);
+  font-size: 15px;
+  fill: var(--text-muted);
+}
+
+.cockpit-sketch .sk-on {
+  fill: var(--accent-light);
+}
+
+.sk-card {
+  fill: rgba(238, 242, 247, 0.04);
+  stroke: var(--hairline-strong);
+}
+
+.sk-line {
+  fill: rgba(238, 242, 247, 0.3);
+}
+
+.sk-faint {
+  fill: rgba(238, 242, 247, 0.12);
+}
+
+.sk-accent {
+  fill: var(--accent);
+}
+
+.sk-ok {
+  fill: var(--ok);
+}
+
+.cockpit-note {
+  margin: 12px 0 0;
+  font-family: var(--mono);
+  font-size: 12.5px;
+  color: var(--text-muted);
+}
+
+@media (max-width: 760px) {
+  .cockpit {
+    padding: 22px 18px 20px;
+  }
+
+  .cockpit-sketch text {
+    font-size: 22px;
+  }
+}
