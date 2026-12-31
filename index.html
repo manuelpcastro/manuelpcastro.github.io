@@ -114,16 +114,72 @@
 
           <article class="pane cockpit" id="cockpit">
             <div class="cockpit-text">
-              <div class="badges"><span class="badge">internal tool @ Bizzcontrol</span><span class="badge live">AI agents</span></div>
-              <h3>Developer Cockpit</h3>
-              <p>I designed and built an internal tool that brings a team's work with AI coding agents into one place and shows what needs a person next.</p>
-              <ul class="feature-list">
-                <li><span><strong>Agents with proof.</strong> A fix starts from a failing test and ends in a pull request that a person reviews.</span></li>
-                <li><span><strong>Process that fits the risk.</strong> Risky changes get a plan agreed up front. Small ones don't.</span></li>
-              </ul>
+              <div class="badges"><span class="badge">internal tooling</span><span class="badge live">AI agents</span></div>
+              <h3>AI-assisted development, end to end</h3>
+              <p>I designed and built the system my team uses to work with AI coding agents. Agents run in the cloud or locally, on their own or after a person approves the plan. I measure how it performs and use that to keep improving it.</p>
             </div>
-            <svg class="cockpit-sketch" viewBox="0 0 780 366" role="img" aria-label="Simplified sketch of the cockpit: a board with three columns, agents working, needs a person, and ready for review"><text x="24" y="50">agents working</text><text x="284" y="50" class="sk-on">needs a person</text><text x="544" y="50">ready for review</text><rect class="sk-card" x="24" y="78" width="212" height="78" rx="10"/><rect class="sk-line" x="40" y="94" width="34" height="6" rx="3"/><rect class="sk-line" x="40" y="110" width="150" height="7" rx="3.5"/><rect class="sk-faint" x="40" y="132" width="180" height="5" rx="2.5"/><rect class="sk-accent" x="40" y="132" width="120" height="5" rx="2.5"/><rect class="sk-card" x="24" y="170" width="212" height="78" rx="10"/><rect class="sk-line" x="40" y="186" width="34" height="6" rx="3"/><rect class="sk-line" x="40" y="202" width="124" height="7" rx="3.5"/><rect class="sk-faint" x="40" y="224" width="180" height="5" rx="2.5"/><rect class="sk-accent" x="40" y="224" width="70" height="5" rx="2.5"/><rect class="sk-card" x="24" y="262" width="212" height="78" rx="10"/><rect class="sk-line" x="40" y="278" width="34" height="6" rx="3"/><rect class="sk-line" x="40" y="294" width="98" height="7" rx="3.5"/><rect class="sk-faint" x="40" y="316" width="180" height="5" rx="2.5"/><rect class="sk-accent" x="40" y="316" width="20" height="5" rx="2.5"/><rect class="sk-card" x="284" y="78" width="212" height="78" rx="10"/><rect class="sk-accent" x="300" y="94" width="34" height="6" rx="3"/><rect class="sk-line" x="300" y="110" width="150" height="7" rx="3.5"/><circle class="sk-faint" cx="307" cy="135" r="7"/><rect class="sk-faint" x="322" y="132" width="60" height="6" rx="3"/><rect class="sk-card" x="544" y="78" width="212" height="78" rx="10"/><rect class="sk-ok" x="560" y="94" width="34" height="6" rx="3"/><rect class="sk-line" x="560" y="110" width="150" height="7" rx="3.5"/><circle class="sk-faint" cx="567" cy="135" r="7"/><rect class="sk-faint" x="582" y="132" width="60" height="6" rx="3"/><rect class="sk-card" x="544" y="170" width="212" height="78" rx="10"/><rect class="sk-ok" x="560" y="186" width="34" height="6" rx="3"/><rect class="sk-line" x="560" y="202" width="124" height="7" rx="3.5"/><circle class="sk-faint" cx="567" cy="227" r="7"/><rect class="sk-faint" x="582" y="224" width="60" height="6" rx="3"/></svg>
+            <div class="runs">
+              <div class="run-col">
+                <h4>agents working</h4>
+                <ul>
+                <li>
+                  <span class="run-tags"><b>cloud</b><b>autonomous</b></span>
+                  <span class="run-title" style="width:78%"></span>
+                  <span class="run-bar"><i style="width:70%"></i></span>
+                </li>
+                <li>
+                  <span class="run-tags"><b>local</b><b>plan first</b></span>
+                  <span class="run-title" style="width:60%"></span>
+                  <span class="run-bar"><i style="width:35%"></i></span>
+                </li>
+                <li>
+                  <span class="run-tags"><b>cloud</b><b>autonomous</b></span>
+                  <span class="run-title" style="width:56%"></span>
+                  <span class="run-state warn">AI reviewer asked for changes</span>
+                </li>
+                </ul>
+              </div>
+              <div class="run-col on">
+                <h4>needs a person</h4>
+                <ul>
+                <li>
+                  <span class="run-tags"><b>local</b><b>plan first</b></span>
+                  <span class="run-title" style="width:70%"></span>
+                  <span class="run-state wait">plan to approve</span>
+                </li>
+                <li>
+                  <span class="run-tags"><b>cloud</b><b>plan first</b></span>
+                  <span class="run-title" style="width:84%"></span>
+                  <span class="run-state wait">decision to take</span>
+                </li>
+                </ul>
+              </div>
+              <div class="run-col">
+                <h4>ready for review</h4>
+                <ul>
+                <li>
+                  <span class="run-tags"><b>cloud</b><b>autonomous</b></span>
+                  <span class="run-title" style="width:74%"></span>
+                  <span class="run-state ok">change proven by tests</span>
+                  <span class="run-shots"><i></i><i class="after"></i>before / after screenshots</span>
+                </li>
+                <li>
+                  <span class="run-tags"><b>local</b><b>plan first</b></span>
+                  <span class="run-title" style="width:62%"></span>
+                  <span class="run-state ok">AI reviewer approved</span>
+                </li>
+                </ul>
+              </div>
+            </div>
             <p class="cockpit-note">Simplified sketch, not the real interface.</p>
+            <ul class="devparts">
+              <li><strong>Spec-driven development</strong><span>Short plans agreed before the code, sized to the risk of the change.</span></li>
+              <li><strong>Autonomous agents</strong><span>They take a ticket to a pull request, with tests and screenshots as evidence.</span></li>
+              <li><strong>Live previews</strong><span>Anyone can try a change before it is merged.</span></li>
+              <li><strong>Domain-aware reviewer</strong><span>An AI reviewer that knows the project, alongside general-purpose tools.</span></li>
+              <li><strong>Release automation</strong><span>Changes flow between versions, and conflicts go to a person.</span></li>
+              <li><strong>Developer cockpit</strong><span>One place to see all the work and what needs a person next.</span></li>
+            </ul>
           </article>
         </div>
       </section>
