@@ -61,7 +61,12 @@
     })
   })
 
-  applyFilter('all')
+  // A link such as /?show=impact#projects opens the page already filtered.
+  var wanted = new URLSearchParams(location.search).get('show')
+  var known = chips.some(function (chip) {
+    return chip.getAttribute('data-filter') === wanted
+  })
+  applyFilter(known ? wanted : 'all')
 
   // Video thumbnails come from YouTube; fall back to a plain link if they fail to load.
   document.querySelectorAll('.thumb img').forEach(function (img) {
